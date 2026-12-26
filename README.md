@@ -2,7 +2,7 @@
 
 A macro app for Roblox on Windows, by NyraL.
 
-**[Download the newest version](https://github.com/elliecodinglol/DivineMacro/releases/latest)**
+**[Download the newest version](https://github.com/NyraLol/DivineMacro/releases/latest)**
 
 1. Download `DivineMacro-<version>.zip`, not the "Source code" files.
 2. Unpack the whole zip into a folder of its own.
